@@ -1,3 +1,5 @@
+![Technical Project Banner](./banner.png)
+
 # Hi, I'm Juhi! 👋
 
 I'm a second-year Computer Science undergraduate at Ramdeobaba University, Nagpur.
